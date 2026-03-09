@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopping Cart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page-bg"></div>
+
+  <main class="cart-container">
+
+    <header class="cart-header">
+      <div class="header-top">
+        <span class="store-label">MAISON</span>
+        <h1 class="cart-title">Your Cart</h1>
+        <span class="item-count" id="item-count">4 items</span>
+      </div>
+    </header>
+
+    <!-- ═══════════════ CART ITEMS ═══════════════ -->
+    <section id="cart-items" class="cart-items">
+
+      <article class="cart-item" data-id="1" data-price="89.00">
+        <div class="item-thumb">
+          <span class="item-emoji">👜</span>
+        </div>
+        <div class="item-details">
+          <h2 class="item-name">Canvas Tote Bag</h2>
+          <p class="item-variant">Sand / Large</p>
+          <p class="item-unit-price">$89.00 each</p>
+        </div>
+        <div class="item-controls">
+          <div class="qty-wrap">
+            <button class="qty-btn minus-btn" aria-label="decrease quantity">−</button>
+            <span class="qty-value">2</span>
+            <button class="qty-btn plus-btn" aria-label="increase quantity">+</button>
+          </div>
+          <p class="item-line-price">$178.00</p>
+        </div>
+        <div class="item-actions">
+          <button class="heart-btn" aria-label="like item">
+            <svg class="heart-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </button>
+          <button class="delete-btn" aria-label="remove item">
+            <svg class="trash-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4h6v2"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+
+      <article class="cart-item" data-id="2" data-price="145.00">
+        <div class="item-thumb">
+          <span class="item-emoji">🥿</span>
+        </div>
+        <div class="item-details">
+          <h2 class="item-name">Leather Mules</h2>
+          <p class="item-variant">Cognac / EU 38</p>
+          <p class="item-unit-price">$145.00 each</p>
+        </div>
+        <div class="item-controls">
+          <div class="qty-wrap">
+            <button class="qty-btn minus-btn" aria-label="decrease quantity">−</button>
+            <span class="qty-value">1</span>
+            <button class="qty-btn plus-btn" aria-label="increase quantity">+</button>
+          </div>
+          <p class="item-line-price">$145.00</p>
+        </div>
+        <div class="item-actions">
+          <button class="heart-btn liked" aria-label="like item">
+            <svg class="heart-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </button>
+          <button class="delete-btn" aria-label="remove item">
+            <svg class="trash-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4h6v2"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+
+      <article class="cart-item" data-id="3" data-price="38.00">
+        <div class="item-thumb">
+          <span class="item-emoji">🧤</span>
+        </div>
+        <div class="item-details">
+          <h2 class="item-name">Knit Gloves</h2>
+          <p class="item-variant">Ivory / One Size</p>
+          <p class="item-unit-price">$38.00 each</p>
+        </div>
+        <div class="item-controls">
+          <div class="qty-wrap">
+            <button class="qty-btn minus-btn" aria-label="decrease quantity">−</button>
+            <span class="qty-value">1</span>
+            <button class="qty-btn plus-btn" aria-label="increase quantity">+</button>
+          </div>
+          <p class="item-line-price">$38.00</p>
+        </div>
+        <div class="item-actions">
+          <button class="heart-btn" aria-label="like item">
+            <svg class="heart-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </button>
+          <button class="delete-btn" aria-label="remove item">
+            <svg class="trash-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4h6v2"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+
+      <article class="cart-item" data-id="4" data-price="220.00">
+        <div class="item-thumb">
+          <span class="item-emoji">🧥</span>
+        </div>
+        <div class="item-details">
+          <h2 class="item-name">Cashmere Coat</h2>
+          <p class="item-variant">Camel / Size S</p>
+          <p class="item-unit-price">$220.00 each</p>
+        </div>
+        <div class="item-controls">
+          <div class="qty-wrap">
+            <button class="qty-btn minus-btn" aria-label="decrease quantity">−</button>
+            <span class="qty-value">1</span>
+            <button class="qty-btn plus-btn" aria-label="increase quantity">+</button>
+          </div>
+          <p class="item-line-price">$220.00</p>
+        </div>
+        <div class="item-actions">
+          <button class="heart-btn" aria-label="like item">
+            <svg class="heart-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </button>
+          <button class="delete-btn" aria-label="remove item">
+            <svg class="trash-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4h6v2"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+
+    </section>
+    <!-- ═══════════════ END CART ITEMS ═══════════════ -->
+
+    <!-- ═══════════════ FOOTER / SUMMARY ═══════════════ -->
+    <footer class="cart-footer">
+      <div class="summary">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="subtotal">$581.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Delivery</span>
+          <span class="free-tag">Free</span>
+        </div>
+        <div class="summary-divider"></div>
+        <div class="summary-total">
+          <span class="total-label">Order Total</span>
+          <span class="total-amount" id="total">$581.00</span>
+        </div>
+      </div>
+      <button class="checkout-btn">
+        <span>Checkout</span>
+        <span class="btn-arrow">→</span>
+      </button>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
